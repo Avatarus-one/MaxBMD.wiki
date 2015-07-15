@@ -1,7 +1,7 @@
 # Installation
 To run BmdView.exe you might need to install on of the following packages:  
 - Microsoft Visual C++ 2005 Redistributable Package [x86](http://go.microsoft.com/fwlink/?linkid=65127) [x64](http://www.microsoft.com/en-us/download/details.aspx?id=21254)  
-- Install the kW x-port plugin from http://kwxport.sourceforge.net/
+- Install the kW x-port plugin from http://sourceforge.net/projects/kwxport/
 
 **IMPORTANT:** If upgrading from an older version delete the BmdView folder and ImporterUI.ms in max's plugins directory.  
 
