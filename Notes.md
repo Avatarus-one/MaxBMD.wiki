@@ -1,5 +1,8 @@
 # Notes
 
+- I'm using the old (slightly modifed) version of BmdView.exe to extract the textures so not all textures are automatically extracted.  
+Use BmdView2 to extract any missing tga files, delete the files in the textures folder with a *.ERROR extension and rerun the script to continue.
+
 - The importer creates a folder matching the bmd filename in the same directory and automatically saves the files.  
 e.g. import "C:\Zelda\bmdr\link.bmd" creates  
 "C:\Zelda\bmdr\link\link.max"  
